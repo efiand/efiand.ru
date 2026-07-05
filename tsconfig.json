@@ -13,7 +13,10 @@
 		"typeRoots": ["./node_modules/@types", "./node_modules/site-core/node_modules/@types"],
 		"types": ["node"]
 	},
-	"extends": ["site-core/config/tsconfig.base.json", "site-core/config/tsconfig.host.json"],
+	"extends": [
+		"./node_modules/site-core/config/tsconfig.base.json",
+		"./node_modules/site-core/config/tsconfig.host.json"
+	],
 	"include": [
 		"app/**/*.js",
 		"rolldown.config.js",

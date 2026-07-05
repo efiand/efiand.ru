@@ -1,6 +1,6 @@
 {
 	"dependencies": {
-		"site-core": "github:efiand/site-core#1.2.0"
+		"site-core": "github:efiand/site-core#1.5.4"
 	},
 	"imports": {
 		"#client/*": "./src/client/*",
@@ -18,7 +18,7 @@
 	],
 	"private": true,
 	"scripts": {
-		"build": "site-core-postinstall && site-core-run rolldown -c && site-core-run postcss src/client/css/*.css -d public/bundles && site-core-build-static-pages",
+		"build": "site-core-build",
 		"dev": "site-core-dev",
 		"lint": "site-core-lint",
 		"lint-format": "site-core-lint --write",

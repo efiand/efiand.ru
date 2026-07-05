@@ -1,3 +1,5 @@
+**/*.core.css
+**/*.generated.css
 *cache*
 *tmp*
 .DS_Store
@@ -12,4 +14,3 @@ logs
 node_modules
 public/**/*.html
 public/*.xml
-src/client/css/common/fonts.css

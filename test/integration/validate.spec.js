@@ -13,6 +13,11 @@ describe('Интеграция', () => {
 			const markup = await fixture.getMarkup('/');
 
 			assert.match(markup, /class="promo__image"/);
+			assert.match(markup, /hasSiteCoreConsentCookie/);
+
+			const bannerIndex = markup.indexOf('<div class="cookie-consent"');
+			const scriptIndex = markup.indexOf('<script>', bannerIndex);
+			assert.ok(bannerIndex > -1 && scriptIndex > bannerIndex, 'banner идёт перед reveal-скриптом');
 		});
 
 		test('Страница заказа содержит тарифы', async () => {
