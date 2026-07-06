@@ -13,7 +13,7 @@ setSiteConfig({
 		},
 	},
 	email: 'efiand@ya.ru',
-	privacyRevisionDate: '2026-06-25',
+	privacyRevisionDate: '2026-07-06',
 	projectDescription: 'Сайт веб-разработчика: услуги по созданию сайтов недорого.',
 	projectTitle: 'efiand',
 	version: {
