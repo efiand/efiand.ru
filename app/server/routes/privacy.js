@@ -5,6 +5,21 @@ import { renderTimeTag } from '#core/common/templates/time.js';
 const heading = 'Политика обработки персональных данных';
 const pathname = '/privacy';
 
+const privacyRoute = {
+	/** @type {RouteMethod} */
+	async GET() {
+		return {
+			page: {
+				heading,
+				pageTemplate: renderInnerPage({
+					pathname,
+					template: renderPolicyTemplate(),
+				}),
+			},
+		};
+	},
+};
+
 /** @type {() => string} */
 function renderPolicyTemplate() {
 	const { privacyRevisionDate } = getSiteConfig();
@@ -124,20 +139,5 @@ function renderPolicyTemplate() {
 	</section>
 	`;
 }
-
-const privacyRoute = {
-	/** @type {RouteMethod} */
-	async GET() {
-		return {
-			page: {
-				heading,
-				pageTemplate: renderInnerPage({
-					pathname,
-					template: renderPolicyTemplate(),
-				}),
-			},
-		};
-	},
-};
 
 export { privacyRoute };

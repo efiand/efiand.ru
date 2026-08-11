@@ -20,12 +20,12 @@ describe('Интеграция', () => {
 			assert.ok(bannerIndex > -1 && scriptIndex > bannerIndex, 'banner идёт перед reveal-скриптом');
 		});
 
-		test('Страница заказа содержит тарифы', async () => {
+		test('Страница заказа содержит блок заказа', async () => {
 			const markup = await fixture.getMarkup('/order');
 
-			assert.match(markup, /class="tariffs"/);
+			assert.match(markup, /class="order"/);
 			assert.match(markup, /Заказать сайт/);
-			assert.match(markup, /Миссия/);
+			assert.match(markup, /Обсудить проект/);
 		});
 
 		test('Неизвестный маршрут возвращает страницу 404', async () => {

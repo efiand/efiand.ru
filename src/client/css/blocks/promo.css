@@ -1,9 +1,9 @@
 .promo {
+	box-sizing: border-box;
 	display: flex;
+	flex-grow: 1;
 	flex-direction: column;
 	align-items: center;
-	flex-grow: 1;
-	box-sizing: border-box;
 	min-width: 320px;
 	padding: 1.5rem 1rem 0;
 	overflow: hidden;
@@ -16,16 +16,16 @@
 }
 
 .promo__lead {
-	margin: auto 0 0.5rem;
 	padding-top: 1.5rem;
+	margin: auto 0 0.5rem;
 	transform: scale(0);
 	transform-origin: center bottom;
 }
 
 .promo__text {
 	position: relative;
-	margin: 0 0 1.5rem;
 	padding: 1.5rem;
+	margin: 0 0 1.5rem;
 	text-wrap: balance;
 	background-color: var(--color-white);
 	border-radius: 5rem;
@@ -33,12 +33,12 @@
 }
 
 .promo__text::after {
-	content: "";
 	position: absolute;
 	top: 100%;
 	left: 50%;
 	width: 2rem;
 	height: 2rem;
+	content: "";
 	background-color: inherit;
 	box-shadow: var(--shadow-secondary);
 	transform: translate(-50%, -50%) rotate(45deg);

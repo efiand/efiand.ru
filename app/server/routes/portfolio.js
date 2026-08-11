@@ -15,28 +15,12 @@ const PROJECTS = [
 		url: 'well.efiand.ru',
 	},
 	{
-		description: 'Произведения Андрей Раскатова.',
+		description: 'Премиальный интернет-сборник.',
 		url: 'raskatov.efiand.ru',
 	},
 ];
 
 const heading = 'Портфолио';
-
-/** @type {(project: { description: string; url: string }) => string} */
-function renderProject({ description, url }) {
-	const href = `https://${url}`;
-	const iconSrc = `${href}/favicon.svg`;
-
-	return /* html */ `
-		<li class="portfolio__card">
-			<div class="portfolio__image">
-				<img src="${iconSrc}" width="20" height="20" alt="Логотип проекта «${url}»">
-			</div>
-			<a class="portfolio__link" href="${href}" target="_blank">${url}</a>
-			<p class="portfolio__description">${description}</p>
-		</li>
-	`;
-}
 
 const portfolioRoute = {
 	/** @type {RouteMethod} */
@@ -60,5 +44,21 @@ const portfolioRoute = {
 		};
 	},
 };
+
+/** @type {(project: { description: string; url: string }) => string} */
+function renderProject({ description, url }) {
+	const href = `https://${url}`;
+	const iconSrc = `${href}/favicon.svg`;
+
+	return /* html */ `
+		<li class="portfolio__card">
+			<div class="portfolio__image">
+				<img src="${iconSrc}" width="20" height="20" alt="Логотип проекта «${url}»">
+			</div>
+			<a class="portfolio__link" href="${href}" target="_blank">${url}</a>
+			<p class="portfolio__description">${description}</p>
+		</li>
+	`;
+}
 
 export { portfolioRoute };
