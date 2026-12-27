@@ -33,6 +33,7 @@ const portfolioRoute = {
 					pathname: '/portfolio',
 					template: /* html */ `
 						<div class="portfolio">
+							<p class="portfolio__card portfolio__card--note">Работы, выполненные под NDA, здесь не показаны.</p>
 							<ul class="portfolio__list">${PROJECTS.map(renderProject).join('')}</ul>
 							<a class="portfolio__button button" href="https://career.habr.com/efiand" target="_blank" rel="noopener noreferrer">
 								Резюме
@@ -48,7 +49,8 @@ const portfolioRoute = {
 /** @type {(project: { description: string; url: string }) => string} */
 function renderProject({ description, url }) {
 	const href = `https://${url}`;
-	const iconSrc = `${href}/favicon.svg`;
+	// Копия фавикона проекта: прод-CSP разрешает img-src только 'self' (tools/prod/main.conf).
+	const iconSrc = `/images/${url.split('.')[0]}.svg`;
 
 	return /* html */ `
 		<li class="portfolio__card">

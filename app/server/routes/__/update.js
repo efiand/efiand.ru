@@ -8,7 +8,7 @@ const updateRoute = {
 		return {
 			page: {
 				heading,
-				pageTemplate: renderPromo('Мы обновляемся.', 'Попробуйте обновить страницу.'),
+				pageTemplate: renderPromo('Мы обновляемся.', 'Попробуйте обновить страницу.'),
 			},
 		};
 	},

@@ -12,11 +12,11 @@
 
 Push в `main`: **lint + test всегда**; **deploy по умолчанию** после зелёного CI.
 
-| Маркер в commit message | CI | Deploy |
-| ----------------------- | -- | ------ |
-| *(нет)* | ✅ | ✅ |
-| `[no-deploy]` | ✅ | ❌ |
-| `[WIP]` | ✅ | ❌ |
-| `[skip` (`[skip ci]` …) | ❌ | ❌ |
+| Маркер в commit message | CI  | Deploy |
+| ----------------------- | --- | ------ |
+| _(нет)_                 | ✅  | ✅     |
+| `[no-deploy]`           | ✅  | ❌     |
+| `[WIP]`                 | ✅  | ❌     |
+| `[skip` (`[skip ci]` …) | ❌  | ❌     |
 
-Подробнее — [workflow-core.mdc](.cursor/rules/site-core/workflow-core.mdc) (symlink из site-core).
+Подробнее — [`agents/site-core/workflow.md`](agents/site-core/workflow.md).

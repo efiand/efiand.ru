@@ -5,10 +5,11 @@ import { renderMailtoContactWithPrivacy } from '#core/common/templates/mailto-pr
 /** @type {(statusCode: number, message: string) => string} */
 function renderErrorPage(statusCode, message) {
 	const { baseHost } = getSiteConfig();
+	const errorTitle = `Ошибка ${statusCode}`;
 
 	return renderPromo(
-		`Ошибка ${statusCode}. ${message}`,
-		renderMailtoContactWithPrivacy({ subject: `Ошибка ${statusCode} на сайте ${baseHost}` }),
+		`${errorTitle}. ${message}`,
+		renderMailtoContactWithPrivacy({ subject: `${errorTitle} на сайте ${baseHost}` }),
 	);
 }
 

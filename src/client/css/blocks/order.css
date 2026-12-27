@@ -2,9 +2,9 @@
 	box-sizing: border-box;
 	display: grid;
 	gap: 1rem;
-	justify-items: center;
 	width: 100%;
 	padding: 2rem;
+	scroll-margin-top: 2rem;
 	background-color: var(--color-white);
 	border-radius: 0.5rem;
 	box-shadow: var(--shadow);
@@ -12,8 +12,13 @@
 
 .order__title {
 	margin: 0;
-	font-size: 1.5rem;
+	font-size: 1.25rem;
 	text-align: center;
+}
+
+.order__subtitle {
+	margin: 0.5rem 0 0;
+	font-size: 1rem;
 }
 
 .order__features {
@@ -22,5 +27,12 @@
 }
 
 .order__button {
-	margin-top: 0.5rem;
+	justify-self: center;
+	margin-top: 0.75rem;
+}
+
+@media (min-width: 1240px) {
+	.order {
+		padding: 3rem;
+	}
 }

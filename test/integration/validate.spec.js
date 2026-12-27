@@ -13,11 +13,19 @@ describe('Интеграция', () => {
 			const markup = await fixture.getMarkup('/');
 
 			assert.match(markup, /class="promo__image"/);
-			assert.match(markup, /hasSiteCoreConsentCookie/);
+			assert.match(markup, /cookie-consent\.js/);
 
 			const bannerIndex = markup.indexOf('<div class="cookie-consent"');
-			const scriptIndex = markup.indexOf('<script>', bannerIndex);
-			assert.ok(bannerIndex > -1 && scriptIndex > bannerIndex, 'banner идёт перед reveal-скриптом');
+			const scriptIndex = markup.indexOf('<script src="/cookie-consent.js', bannerIndex);
+			assert.ok(bannerIndex > -1 && scriptIndex > bannerIndex, 'баннер идёт перед скриптом согласия');
+		});
+
+		test('Главная резервирует место под плашкой согласия', async () => {
+			const markup = await fixture.getMarkup('/');
+
+			// cookie-consent.core.css резервирует высоту через body:has(.cookie-consent) [data-layout]::after
+			assert.match(markup, /<div class="layout" data-layout>/);
+			assert.match(markup, /<div class="cookie-consent"/);
 		});
 
 		test('Страница заказа содержит блок заказа', async () => {

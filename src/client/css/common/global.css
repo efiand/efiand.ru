@@ -2,55 +2,25 @@ html {
 	--color-black: #323232;
 	--color-white: #ffffff;
 	--color-link: #1e5f9a;
+	--content-spacing: 0.5rem;
 	--font-basic: "Manrope", sans-serif;
 	--shadow: 0 1px 1px #5555551f, 0 2px 2px #5555553d;
 	--shadow-secondary: 1px 1px 1px #5555551f, 2px 2px 2px #5555553d;
-	--scroll-behavior: auto;
-	--transition: none;
 
 	font-size: 16px;
 }
 
+/* Нормализация (margin body, списки, p, движение) — в core common/global.core.css;
+   здесь только хостовое: типографика, цвет ссылки, кегль. */
 body {
-	margin: 0;
-	line-height: 1.5;
-	font-family: var(--font-basic);
-	font-feature-settings:
-		"tnum" on,
-		"lnum" on;
-	color: var(--color-black);
-	text-rendering: optimizeLegibility;
-	-webkit-tap-highlight-color: transparent;
 	overflow-x: hidden;
-	overflow-anchor: none;
+	font-family: var(--font-basic);
+	line-height: 1.5;
+	color: var(--color-black);
 }
 
 a {
 	color: var(--color-link);
-	text-decoration-thickness: from-font;
-	text-decoration-skip-ink: none;
-}
-
-img {
-	max-width: 100%;
-	height: auto;
-}
-
-ul {
-	padding: 0;
-	margin: 0;
-	list-style: none;
-}
-
-p {
-	margin: 0;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-	html {
-		--transition: 0.3s ease-in-out;
-		--scroll-behavior: smooth;
-	}
 }
 
 @media (min-width: 768px) {

@@ -14,11 +14,11 @@ setSiteConfig({
 	},
 	email: 'efiand@ya.ru',
 	privacyRevisionDate: '2026-07-06',
-	projectDescription: 'Сайт веб-разработчика: услуги по созданию сайтов недорого.',
+	projectDescription: 'Сайт веб-разработчика: услуги по созданию сайтов недорого.',
 	projectTitle: 'efiand',
 	version: {
-		CSS: 7,
-		JS: 2,
+		CSS: 11,
+		JS: 3,
 	},
 	yandexMetrikaId: 102299682,
 });

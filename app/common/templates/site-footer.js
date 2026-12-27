@@ -18,7 +18,7 @@ function renderSiteFooter(pathname = '') {
 		`;
 	}
 
-	const preamble = pathname === '/order' ? 'Нажимая на кнопку, вы соглашаетесь с ' : '';
+	const preamble = pathname === '/order' ? 'Нажимая на кнопку, вы соглашаетесь с ' : '';
 	const policyText = pathname === '/order' ? 'Политикой обработки персональных данных' : 'Политика конфиденциальности';
 
 	return /* html */ `
