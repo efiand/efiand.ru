@@ -51,7 +51,7 @@
 }
 
 .promo__addition a:not(:hover) {
-	text-decoration: none;
+	text-decoration-line: none;
 }
 
 .promo__image {

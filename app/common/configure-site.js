@@ -17,7 +17,7 @@ setSiteConfig({
 	projectDescription: 'Сайт веб-разработчика: услуги по созданию сайтов недорого.',
 	projectTitle: 'efiand',
 	version: {
-		CSS: 11,
+		CSS: 12,
 		JS: 3,
 	},
 	yandexMetrikaId: 102299682,

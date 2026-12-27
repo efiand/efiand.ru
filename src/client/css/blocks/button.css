@@ -4,7 +4,7 @@
 	font-weight: 500;
 	color: var(--color-white);
 	text-align: center;
-	text-decoration: none;
+	text-decoration-line: none;
 	outline-offset: 0.25rem;
 	background-color: #9ea628;
 	border-radius: 1rem;
