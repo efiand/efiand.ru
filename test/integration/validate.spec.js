@@ -28,10 +28,10 @@ describe('Интеграция', () => {
 			assert.match(markup, /<div class="cookie-consent"/);
 		});
 
-		test('Страница заказа содержит блок заказа', async () => {
+		test('Страница заказа содержит карточку тарифа', async () => {
 			const markup = await fixture.getMarkup('/order');
 
-			assert.match(markup, /class="order"/);
+			assert.match(markup, /class="tariff"/);
 			assert.match(markup, /Заказать сайт/);
 			assert.match(markup, /Обсудить проект/);
 		});
@@ -41,6 +41,15 @@ describe('Интеграция', () => {
 
 			assert.match(markup, /Ошибка 404/);
 			assert.match(markup, /Страница не найдена/);
+		});
+
+		test('Ссылки дополнения на странице 404 держат элемент блока', async () => {
+			const markup = await fixture.getMarkup('/unknown-page');
+
+			// Класс даёт ядровый параметр `linkClassName`, и он же единственный адресат правила
+			// `.promo__addition-link` в `src/client/css/blocks/promo.css`: без класса якоря
+			// возвращают себе подчёркивание, а правило остаётся мёртвым.
+			assert.equal(markup.split('class="promo__addition-link"').length - 1, 2);
 		});
 	});
 });

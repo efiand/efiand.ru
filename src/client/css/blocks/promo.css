@@ -50,7 +50,7 @@
 	transform: scale(0);
 }
 
-.promo__addition a:not(:hover) {
+.promo__addition-link:not(:hover) {
 	text-decoration-line: none;
 }
 

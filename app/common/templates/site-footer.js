@@ -2,18 +2,18 @@ import { renderCookieConsentSettingsControl } from '#core/common/templates/cooki
 
 function renderSiteFooter(pathname = '') {
 	if (pathname === '/privacy') {
-		const settingsControl = renderCookieConsentSettingsControl({
+		const settingsControlTemplate = renderCookieConsentSettingsControl({
 			className: 'inner-page__footer-link',
 			pathname,
 		});
 
-		if (!settingsControl) {
+		if (!settingsControlTemplate) {
 			return '';
 		}
 
 		return /* html */ `
 			<footer class="inner-page__footer">
-				${settingsControl}
+				${settingsControlTemplate}
 			</footer>
 		`;
 	}

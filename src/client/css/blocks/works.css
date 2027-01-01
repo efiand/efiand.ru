@@ -1,0 +1,24 @@
+/* Список работ: айтемы в одну колонку, обводки нет — только гэп между элементами. */
+.works {
+	display: grid;
+	gap: 1rem;
+}
+
+/* Айтем — сетка `30px 1fr`: иконка в первой колонке, текст во второй. */
+.works__item {
+	display: grid;
+	grid-template-columns: 30px 1fr;
+	gap: 0.25rem 0.5rem;
+	align-items: center;
+}
+
+/* Ссылка не лезет за ширину колонки: перенос по любому краю. */
+.works__link {
+	font-size: 1.25rem;
+	overflow-wrap: anywhere;
+}
+
+/* Описание — вторая колонка, под ссылкой. */
+.works__description {
+	grid-column: 2;
+}

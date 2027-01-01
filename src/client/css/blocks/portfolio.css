@@ -1,52 +1,14 @@
+/* Обёртка карточек страницы; список работ — отдельный блок `works` (blocks/works.css). */
 .portfolio {
 	display: grid;
-	gap: 1rem;
+	gap: 2rem;
 }
 
-.portfolio__list {
-	display: contents;
-}
-
-.portfolio__card {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.5rem;
-	align-content: flex-start;
-	align-items: center;
-	padding: 1.5rem;
-	background-color: var(--color-white);
-	border-radius: 0.5rem;
-	box-shadow: var(--shadow);
-}
-
-.portfolio__card--note {
-	grid-column: 1 / -1;
-}
-
-.portfolio__image {
-	display: flex;
-	flex: none;
-	padding: 5px;
-	background-color: #dddddd;
-	border-radius: 0.5rem;
-}
-
-.portfolio__link {
-	font-size: 1.25rem;
-}
-
-.portfolio__description {
-	flex: 1 0 100%;
+/* Плашка про NDA — текст по центру. */
+.portfolio__note {
+	text-align: center;
 }
 
 .portfolio__button {
-	grid-column: 1 / -1;
 	justify-self: center;
-	margin-top: 1rem;
-}
-
-@media (min-width: 768px) {
-	.portfolio {
-		grid-template-columns: repeat(2, 1fr);
-	}
 }

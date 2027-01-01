@@ -1,4 +1,5 @@
-.order {
+/* Абстрактная карточка: белый блок с тенью, внутреннее расстояние — через гэп грида. */
+.tariff {
 	box-sizing: border-box;
 	display: grid;
 	gap: 1rem;
@@ -10,29 +11,34 @@
 	box-shadow: var(--shadow);
 }
 
-.order__title {
+.tariff__title {
 	margin: 0;
 	font-size: 1.25rem;
 	text-align: center;
 }
 
-.order__subtitle {
+/* Описательный текст карточки — по центру, как заголовок. */
+.tariff__description {
+	text-align: center;
+}
+
+.tariff__subtitle {
 	margin: 0.5rem 0 0;
 	font-size: 1rem;
 }
 
-.order__features {
+.tariff__features {
 	padding-left: 1rem;
 	list-style: disc;
 }
 
-.order__button {
+.tariff__button {
 	justify-self: center;
 	margin-top: 0.75rem;
 }
 
 @media (min-width: 1240px) {
-	.order {
+	.tariff {
 		padding: 3rem;
 	}
 }
